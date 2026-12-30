@@ -16,14 +16,14 @@
             </section>
             <section class="column">
                 <h3 class="field">Most used languages</h3>
-                <small>estimation from 2.77mb of code in 2481 edited files across 1214 commits</small>
+                <small>estimation from 2.77mb of code in 2484 edited files across 1216 commits</small>
                 <svg class="bar" xmlns="http://www.w3.org/2000/svg" width="460" height="8">
                     <mask id="languages-bar">
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="459.28370926733385" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="459.28370926733385" y="0" width="0.7162907326661299" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="459.2861314698616" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="459.2861314698616" y="0" width="0.7138685301384166" height="8" fill="#ededed"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -35,7 +35,7 @@
                                 Python
                             </div>
                             <small>
-                                <div>770 kB</div>
+                                <div>772 kB</div>
                                 <div>99.84%</div>
                             </small>
                         </div>
